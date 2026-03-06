@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-500;
+}
+
+/* React Quill Dark Mode Overrides */
+.dark .ql-toolbar {
+  @apply border-slate-700 bg-slate-800 text-slate-200;
+}
+.dark .ql-container {
+  @apply border-slate-700 bg-slate-900 text-slate-200;
+}
+.dark .ql-stroke {
+  @apply stroke-slate-300;
+}
+.dark .ql-fill {
+  @apply fill-slate-300;
+}
+.dark .ql-picker-label {
+  @apply text-slate-300;
+}
+.dark .ql-picker-options {
+  @apply bg-slate-800 border-slate-700 text-slate-200;
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Aplikasi Administrasi Wali Kelas",
+  "description": "Aplikasi komprehensif untuk wali kelas mengelola data siswa, absensi, nilai, dan dokumen AI.",
+  "requestFramePermissions": ["camera"]
+}
